@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f5">
+  <meta name="author" content="Kinshuk Barman">
+  <meta name="description" content="Official personal website of Kinshuk Barman — criminal law explorer and independent learner. Connect via email or follow on X (@kinshukbarmanx).">
+  <meta name="keywords" content="Kinshuk Barman, kinshukbarmanx, @kinshukbarmanx, criminal law, legal research, India">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow">
+  <link rel="canonical" href="https://kinshukbarman.in/">
+  <link rel="alternate" hreflang="en-IN" href="https://kinshukbarman.in/">
+  <link rel="alternate" hreflang="x-default" href="https://kinshukbarman.in/">
+  <link rel="me" href="https://x.com/kinshukbarmanx">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Kinshuk Barman">
+  <meta property="og:title" content="Kinshuk Barman (@kinshukbarmanx)">
+  <meta property="og:description" content="Official personal website of Kinshuk Barman. Follow on X (@kinshukbarmanx) or reach out by email.">
+  <meta property="og:url" content="https://kinshukbarman.in/">
+  <meta property="og:locale" content="en_IN">
+  <meta property="profile:username" content="kinshukbarmanx">
+
+  <!-- X / Twitter Card SEO -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Kinshuk Barman (@kinshukbarmanx)">
+  <meta name="twitter:description" content="Official personal website of Kinshuk Barman.">
+  <meta name="twitter:site" content="@kinshukbarmanx">
+  <meta name="twitter:creator" content="@kinshukbarmanx">
+
+  <title>Kinshuk Barman | @kinshukbarmanx</title>
+
+  <!-- Structured Data for Google & Crawlers -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://kinshukbarman.in/#person",
+        "name": "Kinshuk Barman",
+        "alternateName": "@kinshukbarmanx",
+        "url": "https://kinshukbarman.in/",
+        "email": "mailto:kbx@barmanx.com",
+        "sameAs": [
+          "https://x.com/kinshukbarmanx"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://kinshukbarman.in/#website",
+        "url": "https://kinshukbarman.in/",
+        "name": "Kinshuk Barman",
+        "inLanguage": "en-IN",
+        "publisher": { "@id": "https://kinshukbarman.in/#person" }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://kinshukbarman.in/#profile",
+        "url": "https://kinshukbarman.in/",
+        "name": "Kinshuk Barman — Official Profile",
+        "mainEntity": { "@id": "https://kinshukbarman.in/#person" },
+        "isPartOf": { "@id": "https://kinshukbarman.in/#website" }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      min-height: 100%;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    body {
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 24px 20px;
+      background: radial-gradient(circle at 50% 0%, #f5f5f5 0%, #ffffff 62%);
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: flex-end;
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    /* Official black X logo button */
+    .x-btn {
+      width: 42px;
+      height: 42px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #f5f5f5;
+      border-radius: 10px;
+      color: #000000;
+      text-decoration: none;
+      transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .x-btn:hover {
+      background: #e8e8e8;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    .x-btn:focus-visible,
+    .x-reminder:focus-visible,
+    .email-pill:focus-visible,
+    .copy-btn:focus-visible {
+      outline: 2px solid #000000;
+      outline-offset: 3px;
+    }
+
+    .x-btn svg {
+      width: 20px;
+      height: 20px;
+      fill: #000000;
+      display: block;
+    }
+
+    main {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 1;
+      width: 100%;
+      padding: 24px 0;
+    }
+
+    /* Borderless, open 16:9 stage on desktop */
+    .stage {
+      width: min(100%, 960px);
+      aspect-ratio: 16 / 9;
+      background: transparent;
+      padding: clamp(20px, 4vw, 48px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(10px);
+      animation: stageFadeIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Animated pixel-art smiley */
+    .pixel-smiley {
+      width: 56px;
+      height: 56px;
+      margin-bottom: 18px;
+      image-rendering: pixelated;
+      animation: pixelBounce 2.2s steps(2, end) infinite;
+    }
+
+    .pixel-eye {
+      animation: pixelBlink 4.5s steps(1, end) infinite;
+      transform-origin: center;
+    }
+
+    .name {
+      font-size: clamp(2rem, 4.6vw, 3.5rem);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #000000;
+      text-shadow: 0 3px 14px rgba(0, 0, 0, 0.12);
+      animation: gentleBreath 6s ease-in-out 0.8s infinite;
+    }
+
+    .divider {
+      width: 56px;
+      height: 2px;
+      background: #000000;
+      opacity: 0.18;
+      margin: clamp(14px, 2.2vw, 22px) auto;
+    }
+
+    .quote {
+      font-size: clamp(1rem, 1.55vw, 1.18rem);
+      line-height: 1.6;
+      color: #222222;
+      max-width: 46ch;
+      margin: 0 auto 20px;
+    }
+
+    /* Friendly X follow reminder */
+    .x-reminder {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      margin-bottom: 20px;
+      background: #f5f5f5;
+      color: #000000;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 700;
+      border-radius: 999px;
+      transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .x-reminder:hover {
+      background: #000000;
+      color: #ffffff;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    }
+
+    .x-reminder svg {
+      width: 15px;
+      height: 15px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+
+    /* Clean borderless email row */
+    .contact-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 8px 6px 16px;
+      background: #f5f5f5;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    .email-pill {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #000000;
+      text-decoration: none;
+    }
+
+    .email-pill:hover {
+      text-decoration: underline;
+    }
+
+    .copy-btn {
+      padding: 6px 12px;
+      border: 0;
+      border-radius: 999px;
+      background: #ffffff;
+      color: #000000;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .copy-btn:hover {
+      background: #000000;
+      color: #ffffff;
+    }
+
+    .copyright {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: #555555;
+      text-transform: uppercase;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+
+    footer {
+      height: 4px;
+    }
+
+    @keyframes stageFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes gentleBreath {
+      0%, 100% {
+        transform: translateY(0);
+        text-shadow: 0 3px 14px rgba(0, 0, 0, 0.12);
+      }
+      50% {
+        transform: translateY(-2px);
+        text-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
+      }
+    }
+
+    @keyframes pixelBounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-4px); }
+    }
+
+    @keyframes pixelBlink {
+      0%, 92%, 100% { opacity: 1; }
+      94%, 98% { opacity: 0; }
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 16px;
+      }
+
+      .stage {
+        aspect-ratio: auto;
+        min-height: 60svh;
+        width: 100%;
+        padding: 24px 12px;
+      }
+
+      .name {
+        letter-spacing: 0.05em;
+      }
+
+      .contact-bar {
+        flex-wrap: wrap;
+        justify-content: center;
+        border-radius: 14px;
+        padding: 8px 12px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .stage, .name, .pixel-smiley, .pixel-eye {
+        animation: none;
+        opacity: 1;
+        transform: none;
+      }
+      .x-btn, .x-reminder, .copy-btn {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="top-bar">
+    <a class="x-btn" href="https://x.com/kinshukbarmanx" target="_blank" rel="me noopener noreferrer" aria-label="Visit Kinshuk Barman on X">
+      <!-- Official black X logo -->
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+      </svg>
+    </a>
+  </header>
+
+  <main>
+    <section class="stage" aria-label="Profile">
+      <!-- Pixel-art animated smiley -->
+      <svg class="pixel-smiley" viewBox="0 0 12 12" shape-rendering="crispEdges" role="img" aria-label="Pixel smiley">
+        <rect x="3" y="0" width="6" height="1" fill="#000"/>
+        <rect x="2" y="1" width="1" height="1" fill="#000"/>
+        <rect x="9" y="1" width="1" height="1" fill="#000"/>
+        <rect x="1" y="2" width="1" height="1" fill="#000"/>
+        <rect x="10" y="2" width="1" height="1" fill="#000"/>
+        <rect x="0" y="3" width="1" height="6" fill="#000"/>
+        <rect x="11" y="3" width="1" height="6" fill="#000"/>
+        <rect x="1" y="9" width="1" height="1" fill="#000"/>
+        <rect x="10" y="9" width="1" height="1" fill="#000"/>
+        <rect x="2" y="10" width="1" height="1" fill="#000"/>
+        <rect x="9" y="10" width="1" height="1" fill="#000"/>
+        <rect x="3" y="11" width="6" height="1" fill="#000"/>
+        <!-- Face fill -->
+        <rect x="3" y="1" width="6" height="10" fill="#f5f5f5"/>
+        <rect x="1" y="3" width="10" height="6" fill="#f5f5f5"/>
+        <rect x="2" y="2" width="8" height="8" fill="#f5f5f5"/>
+        <!-- Blinking pixel eyes -->
+        <g class="pixel-eye">
+          <rect x="4" y="4" width="1" height="2" fill="#000"/>
+          <rect x="7" y="4" width="1" height="2" fill="#000"/>
+        </g>
+        <!-- Pixel smile -->
+        <rect x="3" y="7" width="1" height="1" fill="#000"/>
+        <rect x="8" y="7" width="1" height="1" fill="#000"/>
+        <rect x="4" y="8" width="4" height="1" fill="#000"/>
+      </svg>
+
+      <h1 class="name">Kinshuk Barman</h1>
+      <div class="divider" aria-hidden="true"></div>
+      <p class="quote">“Truth fears no cross-examination.”</p>
+
+      <a class="x-reminder" href="https://x.com/kinshukbarmanx" target="_blank" rel="me noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+        </svg>
+        Don’t forget to follow me on X — @kinshukbarmanx
+      </a>
+
+      <div class="contact-bar" aria-label="Email contact">
+        <a class="email-pill" href="mailto:kbx@barmanx.com">kbx@barmanx.com</a>
+        <button class="copy-btn" type="button" id="copy-email">Copy</button>
+      </div>
+      <span class="sr-only" id="copy-status" role="status" aria-live="polite"></span>
+
+      <p class="copyright">&copy; 2027 Kinshuk Barman. All rights reserved.</p>
+    </section>
+  </main>
+
+  <footer></footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('copy-email');
+      var status = document.getElementById('copy-status');
+      var email = 'kbx@barmanx.com';
+      if (!btn) return;
+
+      btn.addEventListener('click', function () {
+        var done = function () {
+          btn.textContent = 'Copied';
+          if (status) status.textContent = 'Email copied to clipboard.';
+          setTimeout(function () {
+            btn.textContent = 'Copy';
+            if (status) status.textContent = '';
+          }, 1800);
+        };
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(done).catch(function () {
+            btn.textContent = email;
+          });
+        } else {
+          btn.textContent = email;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
